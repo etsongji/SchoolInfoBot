@@ -1,0 +1,93 @@
+{
+  "schedules": [
+    {
+      "date": "2024-10-21",
+      "event": "중간고사 1일차",
+      "type": "exam",
+      "grade": "전학년",
+      "location": "각 교실",
+      "time": "09:00-15:00"
+    },
+    {
+      "date": "2024-10-22", 
+      "event": "중간고사 2일차",
+      "type": "exam",
+      "grade": "전학년",
+      "location": "각 교실",
+      "time": "09:00-15:00"
+    },
+    {
+      "date": "2024-10-23",
+      "event": "중간고사 3일차", 
+      "type": "exam",
+      "grade": "전학년",
+      "location": "각 교실",
+      "time": "09:00-15:00"
+    },
+    {
+      "date": "2024-10-25",
+      "event": "체육대회",
+      "type": "event",
+      "grade": "전학년",
+      "location": "운동장",
+      "time": "09:00-16:00"
+    },
+    {
+      "date": "2025-04-18",
+      "event": "학교 개교기념일",
+      "type": "holiday",
+      "grade": "전학년",
+      "location": "휴업",
+      "time": "하루종일"
+    },
+    {
+      "date": "2025-11-13",
+      "event": "대학수학능력시험",
+      "type": "exam",
+      "grade": "3학년",
+      "location": "지정 고사장",
+      "time": "08:40-17:40"
+    },
+    {
+      "date": "2025-10-19",
+      "event": "학급회의",
+      "type": "event",
+      "grade": "전학년",
+      "location": "각 교실",
+      "time": "15:00-16:00"
+    },
+    {
+      "date": "2025-10-20",
+      "event": "축제 준비",
+      "type": "event",
+      "grade": "1-2학년",
+      "location": "체육관",
+      "time": "14:00-17:00"
+    },
+    {
+      "date": "2025-10-21",
+      "event": "진로 상담",
+      "type": "event",
+      "grade": "2학년",
+      "location": "상담실",
+      "time": "10:00-15:00"
+    }
+  ],
+  "exam_schedules": [
+    {
+      "date": "2024-10-21",
+      "exam_name": "1학기 중간고사",
+      "subjects": ["국어", "영어", "수학"]
+    },
+    {
+      "date": "2024-11-15", 
+      "exam_name": "2025 대학수학능력시험",
+      "subjects": ["전 과목"]
+    },
+    {
+      "date": "2025-10-19", 
+      "exam_name": "test exam",
+      "subjects": ["test"]
+    }
+  ]
+}
